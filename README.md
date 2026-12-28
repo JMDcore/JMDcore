@@ -93,7 +93,7 @@ El simulador en TypeScript y el firmware en C++ interpretan el mismo flujo JSON.
 5. [ChangeLens](https://github.com/JMDcore/JMD-ChangeLens)
 6. [Own-Installer](https://github.com/JMDcore/Own-Installer)
 
-[Explorar los seis proyectos en JMDCore OS ↗](https://jmdcore.com/#/app/projects)
+[Explorar los proyectos en JMDCore OS ↗](https://jmdcore.com/#/app/projects)
 
 ## Laboratorio JMDcore
 
