@@ -53,8 +53,6 @@ La inteligencia artificial es una parte muy importante de mi forma de aprender, 
 
 ## Proyectos destacados
 
-[Explorar los seis proyectos en JMDCore OS ↗](https://jmdcore.com/#/app/projects)
-
 <a href="https://jmdcore.com/#/projects/edgeos-studio"><img align="right" width="31%" src="./assets/projects/edgeos-studio.png" alt="Señales del sensor y de la salida de Estación de nivel en EdgeOS Studio" /></a>
 
 ### `01` [EdgeOS Studio](https://github.com/JMDcore/esp32-edgeos-studio)
@@ -87,175 +85,15 @@ El simulador en TypeScript y el firmware en C++ interpretan el mismo flujo JSON.
 
 </details>
 
----
-
-<a href="https://jmdcore.com/#/projects/spoofscope"><img align="right" width="31%" src="./assets/projects/spoofscope.png" alt="Centro de operaciones defensivas de SpoofScope" /></a>
-
-### `02` [SpoofScope](https://github.com/JMDcore/SpoofScope)
-
-**Ciberseguridad · Inteligencia defensiva** · *Open source · Self-hosted*
-
-Plataforma defensiva self-hosted para registrar la exposición pública de dominios, descubrir registros similares y conservar evidencia explicable para su revisión.
-
-`React` `TypeScript` `FastAPI` `PostgreSQL` `Redis/RQ` `Playwright` `Docker`
-
-[Repositorio](https://github.com/JMDcore/SpoofScope) · [Ver ficha ↗](https://jmdcore.com/#/projects/spoofscope)
-
-<details>
-<summary>Detalles técnicos de SpoofScope</summary>
-
-**Problema**<br>
-La superficie pública de un dominio cambia con el tiempo y las señales de suplantación suelen quedar repartidas entre DNS, TLS, páginas web y registros relacionados.
-
-**Producto**<br>
-Monitorización de activos públicos, detección de typosquatting y señales de suplantación con snapshots inmutables e historial de cambios.
-
-**Ingeniería**<br>
-React y TypeScript sobre Nginx, FastAPI, PostgreSQL, Redis/RQ y APScheduler, desplegados con Docker Compose.
-
-**Características comprobadas**
-
-- Colección pasiva y acotada con controles SSRF
-- Puntuación explicable y snapshots inmutables
-- Pruebas unitarias, de integración, navegador y Docker E2E
-
-</details>
-
----
-
-<a href="https://jmdcore.com/#/projects/hookshield"><img align="right" width="31%" src="./assets/projects/hookshield.png" alt="Inspector de entregas de HookShield" /></a>
-
-### `03` [HookShield](https://github.com/JMDcore/JMD-HookShield)
-
-**Seguridad · Developer tooling** · *Proyecto técnico*
-
-Herramienta para recibir, inspeccionar y proteger entregas de webhooks con controles de seguridad y trazabilidad.
-
-`Next.js` `Fastify` `TypeScript` `SQLite` `HMAC` `AES-GCM` `Docker`
-
-[Repositorio](https://github.com/JMDcore/JMD-HookShield) · [Ver ficha ↗](https://jmdcore.com/#/projects/hookshield)
-
-<details>
-<summary>Detalles técnicos de HookShield</summary>
-
-**Problema**<br>
-Depurar integraciones de webhooks es difícil cuando faltan visibilidad, verificación y un historial seguro de entregas.
-
-**Producto**<br>
-Verificación de firmas y frescura, protección frente a duplicados y replay, y auditoría de cada decisión de seguridad.
-
-**Ingeniería**<br>
-Next.js y Fastify con SQLite, HMAC-SHA256, cifrado AES-256-GCM y un simulador determinista de proveedores.
-
-**Características comprobadas**
-
-- Protocolos GitHub, Stripe y HMAC genérico
-- Rotación de secretos y evidencia append-only
-- Pruebas de firma, replay, límites, acceso y accesibilidad
-
-</details>
-
----
-
-<a href="https://jmdcore.com/#/projects/clientflow"><img align="right" width="31%" src="./assets/projects/clientflow.png" alt="Pipeline comercial de ClientFlow" /></a>
-
-### `04` [ClientFlow](https://github.com/JMDcore/JMD-ClientFlow)
-
-**CRM · Producto web** · *MVP funcional*
-
-CRM ligero para organizar clientes, oportunidades, tareas y próximas acciones sin la complejidad de una suite empresarial.
-
-`Next.js` `TypeScript` `Zustand` `Zod` `Vitest` `Playwright`
-
-[Repositorio](https://github.com/JMDcore/JMD-ClientFlow) · [Ver ficha ↗](https://jmdcore.com/#/projects/clientflow)
-
-<details>
-<summary>Detalles técnicos de ClientFlow</summary>
-
-**Problema**<br>
-Centralizar el seguimiento comercial de profesionales y pequeños negocios sin añadir la fricción de una suite empresarial.
-
-**Producto**<br>
-Dashboard accionable, previsión ponderada, Kanban, búsqueda global, exportación CSV y una demo sin registro.
-
-**Ingeniería**<br>
-Next.js 16 y React 19 con dominio tipado, estado Zustand y reglas de negocio desacopladas de la interfaz.
-
-**Características comprobadas**
-
-- Demo local y restaurable sin registro
-- Kanban, búsqueda global y exportación CSV
-- Vitest, Playwright, integración continua y análisis CodeQL
-
-</details>
-
----
-
-<a href="https://jmdcore.com/#/projects/changelens"><img align="right" width="31%" src="./assets/projects/changelens.png" alt="Comparación de cambios detectados por ChangeLens" /></a>
-
-### `05` [ChangeLens](https://github.com/JMDcore/JMD-ChangeLens)
-
-**Automatización · Observabilidad** · *Proyecto activo*
-
-Plataforma visual para extraer datos, programar monitores y detectar cambios en páginas web de forma segura.
-
-`Next.js` `TypeScript` `Crawlee` `Playwright` `PostgreSQL` `Redis` `BullMQ`
-
-[Repositorio](https://github.com/JMDcore/JMD-ChangeLens) · [Ver ficha ↗](https://jmdcore.com/#/projects/changelens)
-
-<details>
-<summary>Detalles técnicos de ChangeLens</summary>
-
-**Problema**<br>
-Revisar manualmente fuentes web hace difícil detectar cambios relevantes y conservar evidencia de lo ocurrido.
-
-**Producto**<br>
-Monitores programados, extracción controlada, historial de cambios y una interfaz visual para revisar diferencias.
-
-**Ingeniería**<br>
-Next.js y Fastify con PostgreSQL, Redis/BullMQ, almacenamiento S3 privado y workers Crawlee/Playwright aislados del API.
-
-**Características comprobadas**
-
-- Extracción estática y con navegador en workers separados
-- Historial, diferencias de campos, capturas y exportaciones
-- Política de objetivos públicos, validación SSRF y webhooks firmados
-
-</details>
-
----
-
-<a href="https://jmdcore.com/#/projects/own-installer"><img align="right" width="31%" src="./assets/projects/own-installer.png" alt="Editor de recetas de Own-Installer" /></a>
-
-### `06` [Own-Installer](https://github.com/JMDcore/Own-Installer)
-
-**Windows · Herramientas de escritorio** · *Open source · Windows*
-
-Editor de escritorio para definir instalaciones mediante recetas JSON y generar un Setup.exe con Inno Setup.
-
-`C#` `.NET Framework 4.8` `Inno Setup` `PowerShell` `JSON` `GitHub Actions`
-
-[Repositorio](https://github.com/JMDcore/Own-Installer) · [Ver ficha ↗](https://jmdcore.com/#/projects/own-installer)
-
-<details>
-<summary>Detalles técnicos de Own-Installer</summary>
-
-**Problema**<br>
-Distribuir una aplicación en Windows suele exigir repetir descargas, scripts y ajustes manuales en cada equipo.
-
-**Producto**<br>
-Un editor visual y bilingüe para ordenar los pasos, revisar scripts, elegir la apariencia y compilar un único instalador.
-
-**Ingeniería**<br>
-Aplicación C# sobre .NET Framework 4.8, integrada con Inno Setup y PowerShell para producir instaladores verificables.
-
-**Características comprobadas**
-
-- Descargas HTTPS con comprobación SHA-256 obligatoria
-- Recibo de instalación y control explícito de privilegios
-- Pruebas que construyen y ejecutan instaladores reales
-
-</details>
+**Otros proyectos**
+
+2. [SpoofScope](https://github.com/JMDcore/SpoofScope)
+3. [HookShield](https://github.com/JMDcore/JMD-HookShield)
+4. [ClientFlow](https://github.com/JMDcore/JMD-ClientFlow)
+5. [ChangeLens](https://github.com/JMDcore/JMD-ChangeLens)
+6. [Own-Installer](https://github.com/JMDcore/Own-Installer)
+
+[Explorar los seis proyectos en JMDCore OS ↗](https://jmdcore.com/#/app/projects)
 
 ## Laboratorio JMDcore
 
